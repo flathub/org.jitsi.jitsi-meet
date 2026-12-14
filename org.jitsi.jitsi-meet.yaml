@@ -56,8 +56,8 @@ modules:
         path: org.jitsi.jitsi-meet.jitsi-meet.xml
       - type: file
         url: 
-          https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet-x86_64.AppImage
-        sha256: 683232be9d368367c214dad81726a522afa6a9d2c9dde0c3ed2712e633222234
+          https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet-x86_64.AppImage
+        sha256: 958f278ee3aaf1b971c87ce24171bed273c39bdb21ace39c72215bf4f4145416
         only-arches:
           - x86_64
         dest-filename: jitsi-meet.AppImage
@@ -68,8 +68,8 @@ modules:
           url-query: .assets[] | select(.name=="jitsi-meet-x86_64.AppImage") | .browser_download_url
       - type: file
         url: 
-          https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.0/jitsi-meet-arm64.AppImage
-        sha256: 245540127b5d66751559832378cf7b7ed26b7b69792cb53f45cd60253d5b0fbe
+          https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet-arm64.AppImage
+        sha256: dbeb2eb369b0b37e5c989014647e334f3ca9a40a3a34191e96971507736258f9
         only-arches:
           - aarch64
         dest-filename: jitsi-meet.AppImage
